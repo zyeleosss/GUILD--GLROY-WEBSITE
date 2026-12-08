@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796715343.8528855
+  },
+  "zyeleo": {
+    "password": "9e5e58611e1887755f9f94f8756aa974de5fc52c32133c05a296c926f564ad77",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3105913690",
+        "clan_id": "3105913690",
+        "count": 4,
+        "region": "BD",
+        "at": 1796715534.1634872
+      }
+    ],
+    "created": 1796715490.8595607
+  }
+}
